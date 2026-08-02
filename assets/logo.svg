@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Flight Medic UK</title>
+  <g transform="translate(2,4)">
+    <path d="M20 6 L20 18 L38 24 L20 24 L20 34 L14 34 L14 24 L2 24 L10 18 L2 15 L2 12 L14 16 L14 6 Z" fill="#ffffff"/>
+    <rect x="15" y="14" width="10" height="3" fill="#1e88c7"/>
+    <rect x="18.5" y="10.5" width="3" height="10" fill="#1e88c7"/>
+  </g>
+  <text x="48" y="21" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Flight Medic</text>
+  <text x="48" y="37" font-family="'Segoe UI', Arial, sans-serif" font-size="12" letter-spacing="2" fill="#a9d4ec">UK LIMITED</text>
+</svg>
